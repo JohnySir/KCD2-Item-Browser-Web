@@ -1,0 +1,97 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.backgroundDecor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: -1;
+  color: var(--color-accent);
+}
+
+.lionLeft, .lionRight, .swordsLeft, .swordsRight {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+}
+
+.lionLeft { top: 20px; left: 20px; }
+.lionRight { top: 20px; right: 20px; transform: scaleX(-1); }
+.swordsLeft { top: 40%; left: -20px; }
+.swordsRight { top: 40%; right: -20px; }
+
+.header {
+  margin-bottom: 60px;
+  text-align: center;
+  width: 100%;
+  position: relative;
+}
+
+.title {
+  font-size: clamp(2rem, 8vw, 4rem);
+  margin: 10px 0;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 300;
+  text-shadow: 0 0 20px rgba(197, 160, 89, 0.2);
+}
+
+.ornament {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  color: var(--color-accent);
+  opacity: 0.6;
+}
+
+.main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.message, .error {
+  margin-top: 40px;
+  font-size: 1.2rem;
+  color: var(--color-text-dim);
+}
+
+.error {
+  color: #ff4444;
+}
+
+.resultsCount {
+  font-size: 0.9rem;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .backgroundDecor {
+    display: none;
+  }
+  
+  .container {
+    padding: 40px 15px;
+  }
+  
+  .header {
+    margin-bottom: 40px;
+  }
+}
